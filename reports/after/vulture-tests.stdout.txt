@@ -1,0 +1,8 @@
+tests/ru/hse/client/TestServerClientSystem.py:28: unused method 'server_for_tests' (60% confidence)
+tests/ru/hse/client/TestServerlessAccountManagerAuth.py:125: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:111: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationAuth.py:266: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:328: unused attribute 'side_effect' (60% confidence)
+tests/ru/hse/client/TestServerlessClientIntegrationData.py:600: unused attribute 'side_effect' (60% confidence)
+tests/test_regressions.py:83: unused attribute 'side_effect' (60% confidence)
+tests/test_regressions.py:206: unused attribute 'server_auth_data' (60% confidence)

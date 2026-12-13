@@ -1,0 +1,43 @@
+name: Static analysis and tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  static-analysis:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: |
+            requirements.txt
+            requirements-dev.txt
+            requirements-lock.txt
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - name: Install pinned dependencies
+        run: python -m pip install -r requirements-dev.txt -c requirements-lock.txt
+      - name: Run checks in the required order
+        run: python scripts/run_checks.py --output reports/ci
+      - name: Publish job summary
+        if: always() && hashFiles('reports/ci/checks.md') != ''
+        run: cat reports/ci/checks.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Upload successful report
+        uses: actions/upload-artifact@v4
+        with:
+          name: static-analysis-report
+          path: |
+            reports/ci/checks.md
+            reports/ci/results.json
+            reports/ci/*.txt
+          if-no-files-found: error

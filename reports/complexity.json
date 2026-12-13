@@ -1,0 +1,338 @@
+[
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "__init__",
+    "before": 1,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "_normalize_response",
+    "before": null,
+    "after": 4
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "deposit",
+    "before": 8,
+    "after": 2
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "get_active_session",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "get_balance",
+    "before": 9,
+    "after": 2
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "get_login",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "init_data_storage",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/Account.py",
+    "function": "withdraw",
+    "before": 11,
+    "after": 2
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "__init__",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "call_login",
+    "before": 4,
+    "after": 5
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "call_logout",
+    "before": 1,
+    "after": 2
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "call_register",
+    "before": 5,
+    "after": 6
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "get_encoded_password",
+    "before": 1,
+    "after": 1
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "get_exceptions",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "init",
+    "before": 4,
+    "after": 4
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "login",
+    "before": 5,
+    "after": 6
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "logout",
+    "before": 5,
+    "after": 5
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "register",
+    "before": 5,
+    "after": 6
+  },
+  {
+    "file": "src/ru/hse/client/AccountManager.py",
+    "function": "register_exception",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "__init__",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "_post",
+    "before": null,
+    "after": 2
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "deposit",
+    "before": 2,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "get_balance",
+    "before": 2,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "login",
+    "before": 2,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "logout",
+    "before": 2,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "ping",
+    "before": 0,
+    "after": 4
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "ping_server",
+    "before": 0,
+    "after": null
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "register",
+    "before": 2,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/ApiClient.py",
+    "function": "withdraw",
+    "before": 3,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "__init__",
+    "before": 3,
+    "after": 3
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "deposit",
+    "before": 3,
+    "after": 3
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "get_account_manager",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "get_balance",
+    "before": 3,
+    "after": 3
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "login",
+    "before": 7,
+    "after": 7
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "logout",
+    "before": 7,
+    "after": 7
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "register",
+    "before": 7,
+    "after": 7
+  },
+  {
+    "file": "src/ru/hse/client/Client.py",
+    "function": "withdraw",
+    "before": 3,
+    "after": 3
+  },
+  {
+    "file": "src/ru/hse/IAccountDataSource.py",
+    "function": "deposit",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/IAccountDataSource.py",
+    "function": "get_balance",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/IAccountDataSource.py",
+    "function": "withdraw",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "function": "login",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "function": "logout",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "function": "ping",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/IAuthorizationSource.py",
+    "function": "register",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/OperationException.py",
+    "function": "__init__",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/OperationException.py",
+    "function": "__str__",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/OperationException.py",
+    "function": "to_result_string",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "__init__",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "__str__",
+    "before": 1,
+    "after": 1
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "_decode_body",
+    "before": null,
+    "after": 3
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "_response_from_string",
+    "before": 1,
+    "after": 1
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "_response_to_string",
+    "before": 1,
+    "after": 1
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "code_to_error_message",
+    "before": 0,
+    "after": 0
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "from_string",
+    "before": 8,
+    "after": 4
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "helper_function",
+    "before": 0,
+    "after": null
+  },
+  {
+    "file": "src/ru/hse/OperationResponse.py",
+    "function": "to_result_string",
+    "before": 5,
+    "after": 5
+  }
+]

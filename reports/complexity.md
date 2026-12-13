@@ -1,0 +1,62 @@
+# Сложность функций
+
+Плагин: cognitive-complexity 1.3.0. Перед исходным замером AccountManager исправлен один отступ. Порог: 7.
+
+| Файл | Функция | До | После |
+|---|---|---:|---:|
+| src/ru/hse/Account.py | __init__ | 1 | 0 |
+| src/ru/hse/Account.py | _normalize_response | новая | 4 |
+| src/ru/hse/Account.py | deposit | 8 | 2 |
+| src/ru/hse/Account.py | get_active_session | 0 | 0 |
+| src/ru/hse/Account.py | get_balance | 9 | 2 |
+| src/ru/hse/Account.py | get_login | 0 | 0 |
+| src/ru/hse/Account.py | init_data_storage | 0 | 0 |
+| src/ru/hse/Account.py | withdraw | 11 | 2 |
+| src/ru/hse/client/AccountManager.py | __init__ | 0 | 0 |
+| src/ru/hse/client/AccountManager.py | call_login | 4 | 5 |
+| src/ru/hse/client/AccountManager.py | call_logout | 1 | 2 |
+| src/ru/hse/client/AccountManager.py | call_register | 5 | 6 |
+| src/ru/hse/client/AccountManager.py | get_encoded_password | 1 | 1 |
+| src/ru/hse/client/AccountManager.py | get_exceptions | 0 | 0 |
+| src/ru/hse/client/AccountManager.py | init | 4 | 4 |
+| src/ru/hse/client/AccountManager.py | login | 5 | 6 |
+| src/ru/hse/client/AccountManager.py | logout | 5 | 5 |
+| src/ru/hse/client/AccountManager.py | register | 5 | 6 |
+| src/ru/hse/client/AccountManager.py | register_exception | 0 | 0 |
+| src/ru/hse/client/ApiClient.py | __init__ | 0 | 0 |
+| src/ru/hse/client/ApiClient.py | _post | новая | 2 |
+| src/ru/hse/client/ApiClient.py | deposit | 2 | 0 |
+| src/ru/hse/client/ApiClient.py | get_balance | 2 | 0 |
+| src/ru/hse/client/ApiClient.py | login | 2 | 0 |
+| src/ru/hse/client/ApiClient.py | logout | 2 | 0 |
+| src/ru/hse/client/ApiClient.py | ping | 0 | 4 |
+| src/ru/hse/client/ApiClient.py | ping_server | 0 | удалена |
+| src/ru/hse/client/ApiClient.py | register | 2 | 0 |
+| src/ru/hse/client/ApiClient.py | withdraw | 3 | 0 |
+| src/ru/hse/client/Client.py | __init__ | 3 | 3 |
+| src/ru/hse/client/Client.py | deposit | 3 | 3 |
+| src/ru/hse/client/Client.py | get_account_manager | 0 | 0 |
+| src/ru/hse/client/Client.py | get_balance | 3 | 3 |
+| src/ru/hse/client/Client.py | login | 7 | 7 |
+| src/ru/hse/client/Client.py | logout | 7 | 7 |
+| src/ru/hse/client/Client.py | register | 7 | 7 |
+| src/ru/hse/client/Client.py | withdraw | 3 | 3 |
+| src/ru/hse/IAccountDataSource.py | deposit | 0 | 0 |
+| src/ru/hse/IAccountDataSource.py | get_balance | 0 | 0 |
+| src/ru/hse/IAccountDataSource.py | withdraw | 0 | 0 |
+| src/ru/hse/IAuthorizationSource.py | login | 0 | 0 |
+| src/ru/hse/IAuthorizationSource.py | logout | 0 | 0 |
+| src/ru/hse/IAuthorizationSource.py | ping | 0 | 0 |
+| src/ru/hse/IAuthorizationSource.py | register | 0 | 0 |
+| src/ru/hse/OperationException.py | __init__ | 0 | 0 |
+| src/ru/hse/OperationException.py | __str__ | 0 | 0 |
+| src/ru/hse/OperationException.py | to_result_string | 0 | 0 |
+| src/ru/hse/OperationResponse.py | __init__ | 0 | 0 |
+| src/ru/hse/OperationResponse.py | __str__ | 1 | 1 |
+| src/ru/hse/OperationResponse.py | _decode_body | новая | 3 |
+| src/ru/hse/OperationResponse.py | _response_from_string | 1 | 1 |
+| src/ru/hse/OperationResponse.py | _response_to_string | 1 | 1 |
+| src/ru/hse/OperationResponse.py | code_to_error_message | 0 | 0 |
+| src/ru/hse/OperationResponse.py | from_string | 8 | 4 |
+| src/ru/hse/OperationResponse.py | helper_function | 0 | удалена |
+| src/ru/hse/OperationResponse.py | to_result_string | 5 | 5 |

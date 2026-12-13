@@ -1,0 +1,2 @@
+ INFO Checking project configured at `/home/slava/hse/3_year/qa_and_tests/task6/pyrefly.toml`
+ INFO 39 errors (1 warning)

@@ -1,0 +1,17 @@
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/OperationException.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/IAuthorizationSource.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/IAccountDataSource.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/Account.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/client/Client.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/client/ApiClient.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/OperationResponse.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/tests/ru/hse/client/TestServerClientSystem.py
+error: cannot format /home/slava/hse/3_year/qa_and_tests/task6/src/ru/hse/client/AccountManager.py: cannot use --safe with this file; failed to parse source file AST: unindent does not match any outer indentation level (<unknown>, line 117)
+This could be caused by running Black with an older Python version that does not support new syntax used in your source file.
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/tests/ru/hse/client/TestServerlessClientIntegrationAuth.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/tests/ru/hse/client/TestServerlessAccountModuleData.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/tests/ru/hse/client/TestServerlessAccountManagerAuth.py
+would reformat /home/slava/hse/3_year/qa_and_tests/task6/tests/ru/hse/client/TestServerlessClientIntegrationData.py
+
+Oh no! 💥 💔 💥
+12 files would be reformatted, 3 files would be left unchanged, 1 file would fail to reformat.
