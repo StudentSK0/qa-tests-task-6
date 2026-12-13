@@ -64,7 +64,7 @@ class TestServerClientSystem:
         login = f"register_{uuid4().hex}"
         account = self.client.register(login, "somePassword")
         assert account is not None
-        assert account.active_session
+        assert account.active_session is not None
         assert self.client.logout(account)
 
     def test_client_login_success(self):
@@ -73,5 +73,5 @@ class TestServerClientSystem:
         assert self.client.logout(account)
         account = self.client.login(login, "somePassword")
         assert account is not None
-        assert account.active_session
+        assert account.active_session is not None
         assert self.client.logout(account)

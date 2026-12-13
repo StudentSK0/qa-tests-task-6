@@ -245,3 +245,21 @@ def test_encoding_failure_is_reported(method):
     with patch.object(manager, "get_encoded_password", return_value=None):
         assert getattr(manager, method)("user", "test-value") is None
     assert manager.get_exceptions()[-1].response.code == R.ENCODING_ERROR
+
+
+@pytest.mark.parametrize("method", ["register", "login"])
+def test_zero_session_can_authenticate_and_logout(method):
+    auth_source = create_autospec(IAuthorizationSource)
+    data_source = create_autospec(IAccountDataSource)
+    getattr(auth_source, method).return_value = R(R.SUCCEED, 0)
+    auth_source.logout.return_value = R(R.SUCCEED)
+    manager = AccountManager(auth_source, data_source)
+
+    account = getattr(manager, method)("user", "test-value")
+
+    assert account is not None
+    assert account.active_session == 0
+    assert manager.logout(account) is True
+    auth_source.logout.assert_called_once_with("user", 0)
+    assert "user" not in manager.active_accounts
+    assert manager.get_exceptions() == []
