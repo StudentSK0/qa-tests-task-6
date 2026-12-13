@@ -1,27 +1,40 @@
 import os
 import shutil
-import socket
 import time
 from pathlib import Path
 from subprocess import Popen, TimeoutExpired
 from uuid import uuid4
 
 import pytest
+import requests
 
 from ru.hse.client.Client import Client
 
 
-def _wait_port(host: str, port: int, process: Popen, timeout_s: float = 12) -> None:
+def _wait_server(host: str, port: int, process: Popen, timeout_s: float = 30) -> None:
+    # The Java server opens its port before registering the API routes.
+    # Balance is the last registered route; this probe does not change any data.
+    url = f"http://{host}:{port}/account/balance"
     deadline = time.monotonic() + timeout_s
+    last_error = "no HTTP response"
     while time.monotonic() < deadline:
         if process.poll() is not None:
             raise RuntimeError(f"Java server exited with code {process.returncode}")
         try:
-            with socket.create_connection((host, port), timeout=0.3):
-                return
-        except OSError:
-            time.sleep(0.1)
-    raise RuntimeError(f"Server did not start on {host}:{port} within {timeout_s}s")
+            with requests.post(
+                url,
+                json={"login": "__readiness_probe__", "session": 0},
+                timeout=0.5,
+            ) as response:
+                if response.status_code == 200:
+                    return
+                last_error = f"HTTP {response.status_code}"
+        except requests.RequestException as exc:
+            last_error = str(exc)
+        time.sleep(0.1)
+    raise RuntimeError(
+        f"Server API did not become ready at {url} within {timeout_s}s: {last_error}"
+    )
 
 
 class TestServerClientSystem:
@@ -45,7 +58,7 @@ class TestServerClientSystem:
                 text=True,
             )
             try:
-                _wait_port("127.0.0.1", 7000, process)
+                _wait_server("127.0.0.1", 7000, process)
                 yield "local-server"
             finally:
                 process.terminate()
